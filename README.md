@@ -1,44 +1,47 @@
-# 🌐 App Panacea — Demo
+# 🌐 Panacea Medical - App Demo
 
-Aplicación de demostración basada en el sistema desarrollado para **Panacea Medical**.  
-Utiliza **datos ficticios** y permite explorar las principales funcionalidades del sistema.
+Aplicación web de demostración del sistema desarrollado para **Panacea Medical**, orientado a la gestión de turnos médicos.
+
+La demo expone el flujo principal del sistema utilizando datos ficticios.
 
 🔗 **Demo en vivo:** https://panaceaweb.santiagocarranza.net.ar/
 
 ---
 
-## 🧠 Acerca del proyecto
+## 🧠 Contexto
 
-El sistema original está orientado a la **gestión de turnos médicos** por parte de pacientes.  
-Esta demo reproduce su flujo principal en un entorno público para mostrar el funcionamiento de la aplicación.
+Sistema de gestión de turnos médicos para pacientes.
 
-Permite registrarse y recorrer las funcionalidades principales de forma libre.  
-Todos los datos son ficticios, por lo que no afecta información real.
+Incluye selección de profesionales, centros médicos y gestión de turnos disponibles.
 
-Durante el desarrollo, integré la API con el sistema interno de la empresa (C# y SQL Server), trabajando sobre su estructura y base de datos.
-
-Participé en el desarrollo del **frontend** y en la **integración del backend** con la API existente.
+Esta versión replica el flujo principal en un entorno público con datos simulados.
 
 ---
 
-## ⚙️ Tecnologías utilizadas
+## 🧩 Desarrollo
 
-**Frontend**
-- Angular · TypeScript · RxJS  
+Desarrollo full stack de aplicación web para gestión de turnos médicos.
 
-**Backend**
-- Node.js · Express · JWT · SQL Server  
-
-**Integraciones**
-- API interna en C#  
-- Autenticación con JWT  
+- Implementación de frontend con Angular, TypeScript y RxJS, a partir de diseños en Figma
+- Definición de estructura de componentes, rutas y flujo de datos
+- Desarrollo de backend con Node.js y Express
+- Autenticación mediante JWT
+- Análisis de base de datos SQL Server para comprender lógica existente y escribir consultas
+- Integración con sistema interno existente en C#
+- Análisis de código fuente para identificar endpoints, esquemas y lógica del sistema
+- Documentación de endpoints con Swagger
 
 ---
 
-## 🧱 Arquitectura
+##  🔄 Integración y sistema
+- Integración de API con sistema interno de la empresa (C# + SQL Server)
+- Consumo de datos existentes y conexión con lógica preexistente
 
-Aplicación cliente-servidor:  
-el frontend (Angular) consume servicios del backend (Node.js + Express), que gestiona la lógica, autenticación y acceso a datos.
+---
+
+## 🚀 Deploy
+- Implementación de flujo de integración continua con GitHub Actions
+- Deploy en entorno de pruebas para validación funcional de la aplicación
 
 ---
 
