@@ -1,24 +1,10 @@
 # 🌐 Panacea Medical - App Demo
 
-Aplicación web de demostración del sistema desarrollado para **Panacea Medical**, orientado a la gestión de turnos médicos.
+Sistema de gestión médica (Demo). Autenticación de usuarios (registro y login) y prueba de las funcionalidades principales.
 
-La demo expone el flujo principal del sistema utilizando datos ficticios.
+🔗 https://panaceaweb.santiagocarranza.net.ar/
 
-🔗 **Demo en vivo:** https://panaceaweb.santiagocarranza.net.ar/
-
----
-
-## 🧠 Contexto
-
-Sistema de gestión de turnos médicos para pacientes.
-
-Incluye selección de profesionales, centros médicos y gestión de turnos disponibles.
-
-Esta versión replica el flujo principal en un entorno público con datos simulados.
-
----
-
-## 🧩 Desarrollo
+## 🧩 Desarrollo Angular + Node.js
 
 Desarrollo full stack de aplicación web para gestión de turnos médicos.
 
